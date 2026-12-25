@@ -1,0 +1,27 @@
+ <!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html lang="pt-br"
+      xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+    </head>
+    <body>
+        <div class="title">
+            <h1>BUGCHESS</h1>
+        </div>
+        <div class="play-buttons">
+            <input type="button" value="PLAY ONLINE" class="button-main-play"><!-- comment -->
+            <input type="button" value="PLAY WITH A FRIEND" class="button-play-friend" onclick="showFriendsList()"><!-- comment -->
+        </div>
+        <div class="playing-with-friends" hidden>
+            <h2>Convide um amigo para jogar!</h2>
+        </div>
+    </body>
+</html>
