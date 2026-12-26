@@ -35,7 +35,7 @@ public class User implements Serializable{
     private LocalDate birthDate;
     
     @Column(name = "createdat",nullable = false)
-    private LocalDate createdAt;
+    private LocalDate createdAt = LocalDate.now();
     
     @Column(name = "banned")
     private boolean banned = false;

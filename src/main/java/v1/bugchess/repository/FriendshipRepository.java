@@ -10,6 +10,6 @@ import org.springframework.stereotype.Repository;
 import v1.bugchess.model.User;
 
 @Repository
-public interface FrindshipRepository extends JpaRepository<User, Integer> {
+public interface FriendshipRepository extends JpaRepository<User, Integer> {
     
 }

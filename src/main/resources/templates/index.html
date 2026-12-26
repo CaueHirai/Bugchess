@@ -11,33 +11,51 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" th:href="@{/css/style.css}">
+        <script src="js/auth.js"></script>
     </head>
     <body>
         <div class="title">
             <h1>BUGCHESS</h1>
         </div>
+        
+        <!-- ----------------------- Botões ----------------------- -->
         <div class="play-buttons">
             <input type="button" value="PLAY ONLINE" class="button-main-play"><!-- comment -->
             <input type="button" value="PLAY WITH A FRIEND" class="button-play-friend" onclick="showFriendsList()"><!-- comment -->
         </div>
+        
+        <!-- ----------------------- Pop-ups ----------------------- -->
+        
         <div class="big-pop-up-message" id="div-invite-friend" style="visibility: hidden;">
             <h2>Convide um amigo para jogar!</h2>
         </div>
+        
+        <!-- ----------------------- Login e Cadastro ----------------------- -->
+        
         <div class="big-pop-up-message" id="div-login" style="visibility: hidden;">
             <p>Faça login para jogar com amigos! </br> Caso não tenha uma conta, <a href="#" onclick="showCadastro()"> cadastre-se aqui</a>.</p>
             <div class="input-login">    
-                Login:  <input type="text" id="idLogin" class="main-text-area"/> <br/> 
-                Senha:  <input type="text" id="idSenha" class="main-text-area"/> <br/><br/>
+                Login:  <input type="text" id="idUsernameLogin" class="main-text-area"/> <br/> 
+                Senha:  <input type="password" id="idPasswordLogin" class="main-text-area"/> <br/><br/>
                 <input type="button" name="b1" value="Login" onclick="login()" /> &emsp;&nbsp;
+                <div class="div-mensagem-login" id="div-mensagem-login"></div>
             </div>
         </div>
+        
+        
         <div class="big-pop-up-message" id="div-cadastro" style="visibility: hidden;">
             <p>Cadastre-se gratuitamente, se já tiver uma conta, faça <a href="#" onclick="showLogin()">login aqui</a>.</p>
             <div class="input-login">    
-                Login:  <input type="text" id="idLogin" class="main-text-area"/> <br/> 
-                Senha:  <input type="text" id="idSenha" class="main-text-area"/> <br/><br/>
-                <input type="button" name="b1" value="Login" onclick="login()" /> &emsp;&nbsp;
+                Name:  <input type="text" id="idName" class="main-text-area"/> <br/> 
+                Login:  <input type="text" id="idUsername" class="main-text-area"/> <br/> 
+                Senha:  <input type="password" id="idPassword" class="main-text-area"/> <br/>
+                Birth date:  <input type="date" id="idBirthDate" class="main-text-area"/> <br/> <br/>
+                <input type="button" name="b1" value="Register" onclick="registration()" /> &emsp;&nbsp;
+                <div class="div-mensagem" id="div-mensagem"></div>
             </div>
         </div>
+        
+        <!-- ----------------------- ----------------------- -->
+        
     </body>
 </html>
