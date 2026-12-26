@@ -20,8 +20,24 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
             <input type="button" value="PLAY ONLINE" class="button-main-play"><!-- comment -->
             <input type="button" value="PLAY WITH A FRIEND" class="button-play-friend" onclick="showFriendsList()"><!-- comment -->
         </div>
-        <div class="playing-with-friends" hidden>
+        <div class="big-pop-up-message" id="div-invite-friend" style="visibility: hidden;">
             <h2>Convide um amigo para jogar!</h2>
+        </div>
+        <div class="big-pop-up-message" id="div-login" style="visibility: hidden;">
+            <p>Faça login para jogar com amigos! </br> Caso não tenha uma conta, <a href="#" onclick="showCadastro()"> cadastre-se aqui</a>.</p>
+            <div class="input-login">    
+                Login:  <input type="text" id="idLogin" class="main-text-area"/> <br/> 
+                Senha:  <input type="text" id="idSenha" class="main-text-area"/> <br/><br/>
+                <input type="button" name="b1" value="Login" onclick="login()" /> &emsp;&nbsp;
+            </div>
+        </div>
+        <div class="big-pop-up-message" id="div-cadastro" style="visibility: hidden;">
+            <p>Cadastre-se gratuitamente, se já tiver uma conta, faça <a href="#" onclick="showLogin()">login aqui</a>.</p>
+            <div class="input-login">    
+                Login:  <input type="text" id="idLogin" class="main-text-area"/> <br/> 
+                Senha:  <input type="text" id="idSenha" class="main-text-area"/> <br/><br/>
+                <input type="button" name="b1" value="Login" onclick="login()" /> &emsp;&nbsp;
+            </div>
         </div>
     </body>
 </html>
