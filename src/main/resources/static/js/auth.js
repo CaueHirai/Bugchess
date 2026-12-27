@@ -1,9 +1,10 @@
 let logado = false;
 
 function showFriendsList() {
-    if (!logado)
+    if (!logado){
         showLogin();
-    return;
+        return;
+    }
     document.getElementById("div-invite-friend").style.visibility = "visible";
     document.getElementById("div-login").style.visibility = "hidden";
     document.getElementById("div-cadastro").style.visibility = "hidden";
@@ -50,7 +51,10 @@ function login() {
                 return response.text();
             })
             .then(s => {
-                document.getElementById("div-mensagem-login").innerHTML = ("Bem vindo! " + s);
+                document.getElementById("div-login").style.visibility = "hidden";
+                document.getElementById("div-cadastro").style.visibility = "hidden";
+                logado = true;
+                showFriendsList();
             })
             .catch(error => {
                 document.getElementById("div-mensagem-login").innerHTML = ("Erro ao realizar login:" + error);
@@ -91,9 +95,11 @@ function registration() {
                 return response.text();
             })
             .then(s => {
-                document.getElementById("div-mensagem").innerHTML = ("Bem vindo! " + s);
+                document.getElementById("div-login").style.visibility = "visible";
+                document.getElementById("div-cadastro").style.visibility = "hidden";
+                document.getElementById("div-mensagem-login").innerHTML = (s);
             })
             .catch(error => {
-                document.getElementById("div-mensagem").innerHTML = ("Erro ao realizar login:" + error);
+                document.getElementById("div-mensagem").innerHTML = (error);
             });
 }
